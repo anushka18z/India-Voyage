@@ -1,0 +1,19 @@
+body {  
+    background-color: #FFFFFF; /* White for the background */  
+}  
+
+.header {  
+    background-color: #FF9933; /* Saffron for the header */  
+    color: white; /* White text color for contrast */  
+    text-align: center; /* Center the header text */  
+    padding: 10px; /* Add some padding */  
+}  
+
+.map-container {  
+    background-color: #138808; /* Green for the map background */  
+    padding: 20px; /* Add some padding */  
+}  
+
+.map {  
+    border: 2px solid #FF9933; /* Optional: border in saffron */  
+}  

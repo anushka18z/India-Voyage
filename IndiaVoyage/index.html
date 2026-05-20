@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India - Premium Tourism Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>Explore India</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#login" class="nav-link login-btn">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Festival Notification -->
+    <div class="notification-banner">
+        <div class="notification-content">
+            <i class="fas fa-gift"></i>
+            <span>🎉 Special Festival Discounts Available! Get up to 30% off on India tour packages during Diwali, Holi & other major festivals!</span>
+            <button class="close-notification">&times;</button>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover the Incredible India</h1>
+            <p>Embark on a journey through diverse cultures, magnificent landscapes, and unforgettable experiences across the vibrant states of India.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn primary">Explore Destinations</a>
+                <a href="#login" class="btn secondary">Plan Your Trip</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="India Tourism">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Explore India</h2>
+                <p>Your trusted partner for authentic Indian travel experiences</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Why Choose Us?</h3>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-map-signs"></i>
+                            <div>
+                                <h4>Local Expertise</h4>
+                                <p>Deep knowledge of India's hidden gems and cultural treasures</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Personalized Service</h4>
+                                <p>Customized itineraries tailored to your preferences and interests</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Safe & Reliable</h4>
+                                <p>Trusted accommodations and transportation for peace of mind</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>24/7 Support</h4>
+                                <p>Round-the-clock assistance throughout your journey</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>5000+</h3>
+                        <p>Happy Travelers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>28</h3>
+                        <p>States Covered</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Explore India's magnificent states with our interactive map and discover cultural treasures</p>
+            </div>
+            
+            <!-- Interactive India Map -->
+            <div class="map-section">
+                <div class="map-header">
+                    <h3>Interactive Map of India</h3>
+                    <p>Click on any state to discover its unique culture, festivals, and attractions</p>
+                </div>
+                <div class="map-container">
+                    <img class="map" src="indiamap.jpg" usemap="#image_map" alt="Interactive Map of India">
+                    <map name="image_map">
+                        <area alt="Gujarat" title="Gujarat" href="javascript:void(0)" onclick="showStateInfo('Gujarat', 'Famous for Dandiya Raas, vibrant culture, and historic architecture')" coords="46,445,44,412,104,400,146,405,179,444,151,517,131,453,127,486,89,501,52,464,86,442" shape="poly">
+                        <area alt="Goa" title="Goa" href="javascript:void(0)" onclick="showStateInfo('Goa', 'Beautiful beaches, Portuguese heritage, and the famous Carnival')" coords="169,632,10" shape="circle">
+                        <area alt="Maharashtra" title="Maharashtra" href="javascript:void(0)" onclick="showStateInfo('Maharashtra', 'Home to Mumbai, rich Marathi culture, and historic forts')" coords="140,508,156,515,168,490,173,472,208,485,232,487,268,480,298,479,322,480,326,505,323,510,323,521,320,532,310,538,262,532,254,548,238,564,226,577,208,581,197,592,176,619,162,620,155,604" shape="poly">
+                        <area alt="Madhya Pradesh" title="Madhya Pradesh" href="javascript:void(0)" onclick="showStateInfo('Madhya Pradesh', 'Heart of India with ancient temples and wildlife sanctuaries')" coords="338,455,327,479,266,481,244,470,230,488,200,479,183,477,170,457,191,419,192,396,234,411,238,364,287,343,274,406,282,386,348,387,378,412,349,423,361,432,356,445" shape="poly">
+                        <area alt="Karnataka" title="Karnataka" href="javascript:void(0)" onclick="showStateInfo('Karnataka', 'Garden city Bangalore, historic Hampi, and classical music')" coords="177,644,177,633,175,621,180,612,176,603,191,589,210,593,210,579,229,585,229,573,246,558,252,559,255,579,247,605,254,619,241,629,235,641,239,658,250,666,240,666,257,668,268,673,276,683,266,692,253,705,253,717,232,723,206,707,190,693" shape="poly">
+                        <area alt="Kerala" title="Kerala" href="javascript:void(0)" onclick="showStateInfo('Kerala', 'Gods Own Country with backwaters, Onam festival, and spices')" coords="192,695,225,718,240,755,248,781,243,799,226,773" shape="poly">
+                        <area alt="Tamil Nadu" title="Tamil Nadu" href="javascript:void(0)" onclick="showStateInfo('Tamil Nadu', 'Ancient temples, classical dance, and Dravidian architecture')" coords="244,801,249,773,239,754,226,720,246,720,258,711,258,694,273,695,292,686,314,677,318,698,308,717,307,751,288,760,288,775,272,787,259,807" shape="poly">
+                        <area alt="Rajasthan" title="Rajasthan" href="javascript:void(0)" onclick="showStateInfo('Rajasthan', 'Royal palaces, desert safaris, and colorful Rajasthani culture')" coords="82,316,114,319,144,282,160,256,178,258,202,283,222,312,239,307,256,330,266,339,232,368,239,410,228,410,212,420,207,398,194,394,189,403,190,424,175,436,163,426,148,407,130,404,107,399,93,385,79,368,77,352,65,344,69,328,76,321" shape="poly">
+                        <area alt="Uttar Pradesh" title="Uttar Pradesh" href="javascript:void(0)" onclick="showStateInfo('Uttar Pradesh', 'Home to the iconic Taj Mahal and spiritual city of Varanasi')" coords="244,258,246,294,249,307,253,327,256,337,284,341,289,354,292,380,308,382,332,388,364,393,384,416,399,380,420,370,410,349,400,327,383,326,352,312,283,270,256,250,253,254" shape="poly">
+                        <area alt="Punjab" title="Punjab" href="javascript:void(0)" onclick="showStateInfo('Punjab', 'Land of five rivers, Sikh heritage, and vibrant Bhangra dance')" coords="209,196,236,232,232,248,221,260,204,267,174,257,167,248,183,224,187,203" shape="poly">
+                        <area alt="Kashmir" title="Kashmir" href="javascript:void(0)" onclick="showStateInfo('Kashmir', 'Paradise on Earth with snow-capped mountains and pristine lakes')" coords="160,139,160,131,169,110,138,86,151,65,195,56,212,68,240,104,282,94,300,92,318,112,309,130,296,143,286,149,300,179,293,189,270,186,248,176,233,167,218,181,206,193,188,186,178,178,162,166,160,150" shape="poly">
+                        <area alt="West Bengal" title="West Bengal" href="javascript:void(0)" onclick="showStateInfo('West Bengal', 'Cultural capital with Durga Puja, literature, and Bengali cuisine')" coords="488,473,513,473,523,470,524,456,521,432,513,420,517,408,508,404,502,397,520,382,507,364,496,384,490,412,479,421,452,430,472,461" shape="poly">
+                        <area alt="Assam" title="Assam" href="javascript:void(0)" onclick="showStateInfo('Assam', 'Tea gardens, Kaziranga National Park, and Bihu festival')" coords="540,360,552,346,565,340,579,340,594,338,614,337,631,336,653,320,676,315,682,325,673,336,661,340,638,362,613,407,601,401,611,378,600,369,584,365,566,365,545,373" shape="poly">
+                        <area alt="Telangana" title="Telangana" href="javascript:void(0)" onclick="showStateInfo('Telangana',' Tech & temples')" coords="253,564,250,586,252,612,271,617,288,608,311,596,350,578,336,574,324,550,312,548,310,529,292,528,276,516,258,547" shape="poly">
+                        <area alt="Himachal Pradesh" title="Himachal Pradesh" href="javascript:void(0)" onclick="showStateInfo('Himachal Pradesh', 'Snow-kissed valleys, Shimla Mall Road')" coords="210,194,216,179,234,168,244,176,264,177,270,189,280,199,282,222,265,221,260,227,256,244,243,236,220,213" shape="poly">
+                        <area alt="Andhra Pradesh" title="Andhra Pradesh" href="javascript:void(0)" onclick="showStateInfo('Andhra Pradesh','Coastal classic with spice Tirupati, Konaseema')" coords="268,694,270,672,254,668,238,661,252,654,238,654,240,638,247,617,259,617,270,614,282,611,302,598,314,593,325,588,350,574,369,554,384,554,396,539,409,545,424,539,404,560,363,592,356,602,340,605,333,621,315,628,315,680" shape="poly">
+                        <area alt="Nagaland" title="Nagaland" href="javascript:void(0)" onclick="showStateInfo('Nagaland','Tribal tapestry, vibrant festivals Kohima Village, Hornbill Festival grounds')" coords="631,376,647,353,669,341,661,372" shape="poly">
+                        <area alt="Manipur" title="Manipur" href="javascript:void(0)" onclick="showStateInfo('Manipur','Handloom heritage, scenic streams Loktak Lake, Imphal War Memorial')" coords="628,380,640,376,653,380,655,395,645,414,624,415,616,404" shape="poly">
+                        <area  alt="Mizoram" title="Mizoram" href="javascript:void(0)" onclick="showStateInfo('Mizoram','Green serenity, hillside traditions Aizawl Zoological Garden, Phawngpui Peak')" coords="608,464,599,406,620,412,624,442,622,470" shape="poly">
+                        <area  alt="Tripura " title="Tripura " href="javascript:void(0)" onclick="showStateInfo('Tripura','Pine valley, heritage echoes, Ujjayanta Palace, Neermahal')" coords="588,408,576,412,576,424,577,438,590,439,600,412" shape="poly">
+                        <area  alt="Arunachal Pradesh " title="Arunachal Pradesh " href="javascript:void(0)" onclick="showStateInfo('Arunachal Pradesh',' Misty mountains, serene frontier, Tawang Monastery, Sessa Orchid')" coords="592,320,596,332,610,336,627,342,648,321,664,314,676,311,688,309,686,315,693,326,705,322,713,313,714,304,698,301,695,277,687,272,671,280,650,277,646,286,625,296,612,309" shape="poly">
+                        <area alt="Meghalaya" title="Meghalaya" href="javascript:void(0)"  onclick="showStateInfo('Meghalaya','Sky-high clouds, living root bridges, Mawlynnong, Nongriat Bridges')" coords="540,378,551,369,567,366,591,364,608,373,606,387,594,383,552,384" shape="poly">
+                        <area alt="Sikkim" title="Sikkim" href="javascript:void(0)" onclick="showStateInfo('Sikkim','Mountain serenity, monastic peace, Rumtek Monastery, Pemayangtse Monastery')" coords="511,324,14" shape="circle">
+                        <area alt="Assam" title="Assam" href="javascript:void(0)" onclick="showStateInfo('Assam','Tea-scented hills, vibrant culture, Kaziranga National Park, Manas')" coords="540,360,552,346,565,340,579,340,594,338,614,337,631,336,653,320,676,315,682,325,673,336,661,340,638,362,613,407,601,401,611,378,600,369,584,365,566,365,545,373" shape="poly">
+                        <area alt="Haryana " title="Haryana" href="javascript:void(0)" onclick="showStateInfo('Haryana','Farmlands fierce, modern energy ,Kurukshetra, Battle of Panipat sites')" coords="184,271,200,277,207,291,220,313,234,307,247,314,250,301,234,292,246,282,249,265,253,253,251,245,240,242,223,261,209,267,188,259" shape="poly">
+                        <area alt="Uttarkhand" title="Uttarkhand" href="javascript:void(0)" onclick="showStateInfo('Uttarakhand','Adventure abode, pilgrimage hub, Kedarnath, Badrinath, Valley of Flowers')" coords="270,262,288,279,296,281,310,285,322,260,329,247,306,231,294,221,280,219,270,219,260,223,256,232,256,247,259,253" shape="poly">
+                        <area alt="Chhattisgarh" title="Chhattisgarh" href="javascript:void(0)" onclick="showStateInfo('Chhattisgarh','Jungle treasure, tribal rhythms, Bastar Palace, Chitrakote Falls')" coords="389,411,402,425,412,448,398,463,386,483,368,493,370,520,358,514,362,532,358,552,340,572,322,552,320,540,328,493,331,470,362,439,356,426,371,420" shape="poly">
+                        <area alt="Orrisa" title="Orrisa" href="javascript:void(0)" onclick="showStateInfo('Orrisa','Temple treasure, artful coastlines, Konark Sun Temple, Jagannath Temple, Puri')" coords="402,455,442,462,460,457,484,470,472,499,459,515,440,521,426,538,379,560,364,564,348,570,362,532,358,520,370,523,370,495" shape="poly">
+                        <area alt="Jharkhand" title="Jharkhand" href="javascript:void(0)" onclick="showStateInfo('Jharkhand','Mineral mystique, forested reserves, Parasnath Hills, Betla National Park')" coords="390,402,407,431,412,453,426,455,447,464,456,453,472,460,463,443,446,433,467,425,493,409,498,394,488,382,462,401,448,398,430,405,424,404,420,402" shape="poly">
+                        <area alt="Bihar" title="Bihar" href="javascript:void(0)" onclick="showStateInfo('Bihar','Heritage heartland, ancient rivers, Nalanda University ruins, Mahabodhi Temple')" coords="392,401,420,409,452,394,464,403,480,397,492,379,500,373,500,351,479,351,452,348,444,345,413,327,404,328,410,342,409,359,416,365,389,387" shape="poly">
+                        <area alt="Delhi(Capital State)" title="Delhi(Capital State)" href="javascript:void(0)" onclick="showStateInfo('Delhi','Capital State Of India')" coords="245,293,7" shape="circle">
+
+
+                    </map>
+                </div>
+            </div>
+
+            <!-- State Information Modal -->
+            <div id="stateModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <h3 id="stateName"></h3>
+                    <p id="stateDescription"></p>
+                    <div class="modal-actions">
+                        <button class="btn primary" onclick="selectDestination()">Select This Destination</button>
+                        <button class="btn secondary" onclick="learnMore()">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Cards -->
+            <div class="service-cards">
+                <div class="service-card">
+                    <i class="fas fa-route"></i>
+                    <h3>Custom Itineraries</h3>
+                    <p>Personalized travel plans based on your interests and duration</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hotel"></i>
+                    <h3>Accommodation</h3>
+                    <p>From luxury hotels to authentic homestays and Airbnb options</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-car"></i>
+                    <h3>Transportation</h3>
+                    <p>Comfortable and safe travel arrangements throughout India</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Local Guides</h3>
+                    <p>Expert local guides who bring culture and history to life</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Travelers Say</h2>
+                <p>Real experiences from real travelers</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The interactive map helped me plan my perfect India trip! Visited 5 states and each experience was magical. The local guides were incredibly knowledgeable."</p>
+                    <div class="reviewer">
+                        <img src="https://cdn.imgbin.com/5/1/24/imgbin-portrait-photography-smile-hair-coloring-smile-uFw1zYFzv1PJtajdbL5ae1DtD.jpg" alt="Sarah Johnson">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>USA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excellent service and attention to detail. The festival discounts made our Diwali trip to Rajasthan absolutely unforgettable and budget-friendly!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=150" alt="James Wilson">
+                        <div>
+                            <h4>James Wilson</h4>
+                            <span>Australia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"From the backwaters of Kerala to the palaces of Rajasthan, every moment was perfectly organized. The homestay experience was the highlight!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&w=150" alt="Maria Garcia">
+                        <div>
+                            <h4>Maria Garcia</h4>
+                            <span>Spain</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login" class="login">
+        <div class="container">
+            <div class="login-content">
+                <div class="login-form-section">
+                    <h2>Plan Your India Adventure</h2>
+                    <form id="loginForm" class="travel-form">
+                        <div class="form-section">
+                            <h3>Personal Information</h3>
+                            <div class="form-group">
+                                <input type="text" id="fullName" name="fullName" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="country" name="country" required>
+                                    <option value="">Select Country</option>
+                                    <option value="usa">United States</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="canada">Canada</option>
+                                    <option value="australia">Australia</option>
+                                    <option value="germany">Germany</option>
+                                    <option value="france">France</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Travel Preferences</h3>
+                            <div class="form-group">
+                                <label>Number of Persons</label>
+                                <div class="number-input">
+                                    <button type="button" onclick="changeValue('persons', -1)">-</button>
+                                    <input type="number" id="persons" name="persons" value="2" min="1" max="20" readonly>
+                                    <button type="button" onclick="changeValue('persons', 1)">+</button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Duration (Weeks)</label>
+                                <div class="number-input">
+                                    <button type="button" onclick="changeValue('duration', -1)">-</button>
+                                    <input type="number" id="duration" name="duration" value="2" min="1" max="12" readonly>
+                                    <button type="button" onclick="changeValue('duration', 1)">+</button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Accommodation Preference</label>
+                                <div class="radio-group">
+                                    <label class="radio-option">
+                                        <input type="radio" name="accommodation" value="luxury-hotels">
+                                        <span>Luxury Hotels</span>
+                                    </label>
+                                    <label class="radio-option">
+                                        <input type="radio" name="accommodation" value="boutique-hotels">
+                                        <span>Boutique Hotels</span>
+                                    </label>
+                                    <label class="radio-option">
+                                        <input type="radio" name="accommodation" value="airbnb">
+                                        <span>Airbnb</span>
+                                    </label>
+                                    <label class="radio-option">
+                                        <input type="radio" name="accommodation" value="homestays" checked>
+                                        <span>Local Homestays</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Package Selection</h3>
+                            <div class="package-grid">
+                                <label class="package-option">
+                                    <input type="checkbox" name="packages" value="cultural-heritage">
+                                    <div class="package-card">
+                                        <i class="fas fa-monument"></i>
+                                        <h4>Cultural Heritage</h4>
+                                        <p>Temples, monuments, and historical sites</p>
+                                    </div>
+                                </label>
+                                <label class="package-option">
+                                    <input type="checkbox" name="packages" value="nature-wildlife">
+                                    <div class="package-card">
+                                        <i class="fas fa-leaf"></i>
+                                        <h4>Nature & Wildlife</h4>
+                                        <p>National parks, wildlife safaris, and nature trails</p>
+                                    </div>
+                                </label>
+                                <label class="package-option">
+                                    <input type="checkbox" name="packages" value="adventure-sports">
+                                    <div class="package-card">
+                                        <i class="fas fa-mountain"></i>
+                                        <h4>Adventure Sports</h4>
+                                        <p>Trekking, river rafting, and outdoor activities</p>
+                                    </div>
+                                </label>
+                                <label class="package-option">
+                                    <input type="checkbox" name="packages" value="spiritual-wellness">
+                                    <div class="package-card">
+                                        <i class="fas fa-om"></i>
+                                        <h4>Spiritual & Wellness</h4>
+                                        <p>Yoga retreats, meditation, and spiritual tours</p>
+                                    </div>
+                                </label>
+                                <label class="package-option">
+                                    <input type="checkbox" name="packages" value="food-cuisine">
+                                    <div class="package-card">
+                                        <i class="fas fa-utensils"></i>
+                                        <h4>Food & Cuisine</h4>
+                                        <p>Culinary tours and cooking workshops</p>
+                                    </div>
+                                </label>
+                                <label class="package-option">
+                                    <input type="checkbox" name="packages" value="festivals-events">
+                                    <div class="package-card">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <h4>Festivals & Events</h4>
+                                        <p>Experience India's vibrant festivals</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn primary full-width">Get Custom Quote</button>
+                            <p class="form-note">We'll contact you within 24 hours with a personalized itinerary and pricing</p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="login-info">
+                    <h3>Why Plan With Us?</h3>
+                    <div class="benefits">
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Customized itineraries based on your preferences</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Best prices guaranteed with festival discounts</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>24/7 support throughout your journey</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Authentic local experiences and homestays</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h4>Need Help?</h4>
+                        <p><i class="fas fa-phone"></i> +91 98XXX 4XX10</p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                        <p><i class="fas fa-clock"></i> Available 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Explore India</h3>
+                    <p>Your gateway to incredible India experiences</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Rajasthan</a></li>
+                        <li><a href="#">Kerala</a></li>
+                        <li><a href="#">Goa</a></li>
+                        <li><a href="#">Kashmir</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Pune, India</p>
+                    <p><i class="fas fa-phone"></i> +91 98XXX XXX32</p>
+                    <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Explore India. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
